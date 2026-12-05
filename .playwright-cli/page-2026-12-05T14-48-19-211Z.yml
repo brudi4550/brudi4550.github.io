@@ -1,0 +1,35 @@
+- generic [ref=f1e2]:
+  - generic: "0"
+  - main [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - paragraph [ref=f1e5]:
+        - generic [ref=f1e6]: Based in
+        - generic [ref=f1e7]: Linz, Austria
+      - paragraph [ref=f1e8]:
+        - generic [ref=f1e9]: human
+        - generic [ref=f1e10]: researcher
+        - generic [ref=f1e11]: idea-to-life-bringer
+    - region "About" [ref=f1e12]
+    - region [ref=f1e13]:
+      - generic [ref=f1e15]:
+        - heading [level=2] [ref=f1e16]
+        - list [ref=f1e20]:
+          - listitem [ref=f1e21]:
+            - link "01 tstar.io" [ref=f1e22] [cursor=pointer]:
+              - /url: https://tstar.io
+              - generic [ref=f1e23]: "01"
+              - text: tstar.io
+              - img
+          - listitem [ref=f1e24]:
+            - link "02 maldamaldort.com" [ref=f1e25] [cursor=pointer]:
+              - /url: https://maldamaldort.com
+              - generic [ref=f1e26]: "02"
+              - text: maldamaldort.com
+              - img
+          - listitem [ref=f1e27]:
+            - link "03 latoscana.at" [ref=f1e28] [cursor=pointer]:
+              - /url: https://latoscana.at
+              - generic [ref=f1e29]: "03"
+              - text: latoscana.at
+              - img
+  - contentinfo [ref=f1e30]

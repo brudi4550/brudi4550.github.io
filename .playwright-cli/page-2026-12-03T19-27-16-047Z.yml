@@ -1,0 +1,126 @@
+- generic [ref=e2]:
+  - generic: "0"
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]:
+        - generic [ref=e6]: Machine learning
+        - generic [ref=e7]: engineer, building models
+        - generic [ref=e8]: that listen to the body.
+      - heading "Alexander Wolf" [level=1] [ref=e9]:
+        - generic [ref=e10]: Alexander
+        - generic [ref=e11]: Wolf
+      - paragraph [ref=e12]: Placeholder note
+    - region "About" [ref=e13]:
+      - heading "About" [level=2] [ref=e14]:
+        - generic [ref=e15]: About
+      - paragraph [ref=e16]:
+        - generic [ref=e17]: I build machine learning
+        - generic [ref=e18]:
+          - text: systems at
+          - link [ref=e19] [cursor=pointer]:
+            - /url: https://www.teamviewer.com
+            - text: TeamViewer
+          - text: .
+        - generic [ref=e20]: Before that I spent two years
+        - generic [ref=e21]: at the Institute for Software
+        - generic [ref=e22]: Engineering at JKU, working
+        - generic [ref=e23]: with the neurology
+        - generic [ref=e24]: department at Neuromed
+        - generic [ref=e25]:
+          - text: Campus Linz on the
+          - link [ref=e26] [cursor=pointer]:
+            - /url: https://projekte.ffg.at/projekt/4348689
+            - text: EPILEPSIA
+        - generic [ref=e27]: "project: collecting clinical"
+        - generic [ref=e28]: data and teaching models to
+        - generic [ref=e29]: see a seizure coming.
+    - region "Writing" [ref=e30]:
+      - heading "Writing" [level=2] [ref=e31]:
+        - generic [ref=e32]: Writing
+      - list [ref=e33]:
+        - listitem [ref=e34]:
+          - link "2025 Master thesis Prediction of epileptic seizures using volatile organic compound data. PDF, 106 pages" [ref=e35] [cursor=pointer]:
+            - /url: /assets/documents/Masterarbeit_Alexander_Wolf.pdf
+            - generic [ref=e36]: "2025"
+            - generic [ref=e37]: Master thesis
+            - generic [ref=e38]: Prediction of epileptic seizures using volatile organic compound data.
+            - generic [ref=e39]: PDF, 106 pages
+        - listitem [ref=e40]:
+          - link "2023 REST vs. GraphQL Pros and cons of the two architecture styles across different use cases. PDF, 6 pages" [ref=e41] [cursor=pointer]:
+            - /url: /assets/documents/PS_CE_Paper_Alexander_Wolf.pdf
+            - generic [ref=e42]: "2023"
+            - generic [ref=e43]: REST vs. GraphQL
+            - generic [ref=e44]: Pros and cons of the two architecture styles across different use cases.
+            - generic [ref=e45]: PDF, 6 pages
+        - listitem [ref=e46]:
+          - link "2022 Bachelor thesis Architectures and frameworks for developing web-based integrated development environments. PDF, 41 pages" [ref=e47] [cursor=pointer]:
+            - /url: /assets/documents/Bachelorarbeit_Alexander_Wolf.pdf
+            - generic [ref=e48]: "2022"
+            - generic [ref=e49]: Bachelor thesis
+            - generic [ref=e50]: Architectures and frameworks for developing web-based integrated development environments.
+            - generic [ref=e51]: PDF, 41 pages
+    - region "Path" [ref=e52]:
+      - heading "Path" [level=2] [ref=e53]:
+        - generic [ref=e54]: Path
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - heading "Experience" [level=3] [ref=e57]
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - generic [ref=e60]: 2025–now
+              - generic [ref=e61]:
+                - heading "Machine Learning Engineer" [level=4] [ref=e62]
+                - paragraph [ref=e63]: TeamViewer
+            - listitem [ref=e64]:
+              - generic [ref=e65]: 2023–2025
+              - generic [ref=e66]:
+                - heading "Software Engineering Researcher" [level=4] [ref=e67]
+                - paragraph [ref=e68]: JKU Linz, Institute for Software Engineering
+                - paragraph [ref=e69]: Machine learning, data collection and analytics with the neurology department at Neuromed Campus Linz.
+            - listitem [ref=e70]:
+              - generic [ref=e71]: 2021–2022
+              - generic [ref=e72]:
+                - heading "University Assistant" [level=4] [ref=e73]
+                - paragraph [ref=e74]: JKU Linz, Institute for Telecooperation
+                - paragraph [ref=e75]: Teaching assistant for Software Development 2.
+        - generic [ref=e76]:
+          - heading "Education" [level=3] [ref=e77]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - generic [ref=e80]: 2023–2025
+              - generic [ref=e81]:
+                - heading "MSc Business Informatics" [level=4] [ref=e82]
+                - paragraph [ref=e83]: JKU Linz
+                - paragraph [ref=e84]: Merit scholarship in 2023 and 2024. Focus on hyperparameter optimization in medical machine learning, with specializations in Networks & Security and Intelligent Information Systems.
+            - listitem [ref=e85]:
+              - generic [ref=e86]: 2019–2022
+              - generic [ref=e87]:
+                - heading "BSc Business Informatics" [level=4] [ref=e88]
+                - paragraph [ref=e89]: JKU Linz
+                - paragraph [ref=e90]: Merit scholarship in 2021 and 2022.
+            - listitem [ref=e91]:
+              - generic [ref=e92]: 2008–2016
+              - generic [ref=e93]:
+                - heading "Matura" [level=4] [ref=e94]
+                - paragraph [ref=e95]: Stiftsgymnasium Kremsmünster
+                - paragraph [ref=e96]: Humanistic high school with a focus on languages.
+  - contentinfo [ref=e97]:
+    - paragraph [ref=e98]: Write to me
+    - link "me@alexanderwolf.xyz" [ref=e99] [cursor=pointer]:
+      - /url: mailto:me@alexanderwolf.xyz
+    - generic [ref=e100]:
+      - paragraph [ref=e101]:
+        - text: Work
+        - link "alexander.wolf@teamviewer.com" [ref=e102] [cursor=pointer]:
+          - /url: mailto:alexander.wolf@teamviewer.com
+      - paragraph [ref=e103]:
+        - text: Elsewhere
+        - link "GitHub" [ref=e104] [cursor=pointer]:
+          - /url: https://github.com/brudi4550
+        - text: ","
+        - link "Stack Overflow" [ref=e105] [cursor=pointer]:
+          - /url: https://stackoverflow.com/users/13034776/brudi4550
+      - paragraph [ref=e106]:
+        - text: Linz, Austria
+        - time [ref=e107]: 20:27:15
+      - paragraph [ref=e108]: © 2026 Alexander Wolf

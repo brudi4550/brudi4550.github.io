@@ -1,0 +1,67 @@
+/* Global styles: design tokens, reset and the few classes shared by several components.
+   Component-specific styles live in each component's <style scoped> block. */
+
+:root {
+  --font-display: 'Satoshi', sans-serif;
+  --font-body: 'Satoshi', sans-serif;
+  --pad: clamp(1rem, 3vw, 2.5rem);
+  --ease: cubic-bezier(0.7, 0, 0.2, 1);
+
+  --bg: #fff;
+  --ink: #000;
+  --muted: #000;
+  --signal: #000;
+  --rule-x: 42vw; /* horizontal position of the vertical rule */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.6s var(--ease), color 0.6s var(--ease);
+}
+
+h1, h2, h3, h4, p, ol, ul { 
+  margin: 0; 
+  padding: 0; 
+}
+ol, ul { list-style: none; }
+a { color: inherit; }
+img { filter: grayscale(1); } /* every picture on the site is black and white */
+::selection { background: var(--signal); color: var(--bg); }
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+/* Shared by the content sections and the footer */
+.section {
+  padding: clamp(5rem, 14vw, 11rem) var(--pad) 0;
+}
+.section-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Text goo-revealed on scroll (animations/gooReveal.js). Hidden until the script
+   wraps it in the filter, so there is no flash. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}

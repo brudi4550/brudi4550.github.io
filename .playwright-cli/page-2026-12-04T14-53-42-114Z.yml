@@ -1,0 +1,75 @@
+- generic [ref=e2]:
+  - generic: "0"
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - img [ref=e5]
+      - paragraph [ref=e16]:
+        - generic [ref=e17]: Based in
+        - generic [ref=e18]: Linz, Austria
+      - heading "Alexander Wolf" [level=1] [ref=e19]:
+        - generic [ref=e20]: Alexander
+        - generic [ref=e21]: Wolf
+      - paragraph [ref=e22]:
+        - generic [ref=e23]: human
+        - text: researcher
+        - text: idea-to-life-bringer
+    - region "About" [ref=e24]:
+      - paragraph [ref=e25]:
+        - generic [ref=e26]:
+          - text: I build machine learning systems at
+          - link [ref=e27] [cursor=pointer]:
+            - /url: https://www.teamviewer.com
+            - text: TeamViewer
+          - text: .
+        - generic [ref=e28]: Before that I spent two years at JKU Linz with the
+        - generic [ref=e29]: neurology department at Neuromed Campus Linz
+        - generic [ref=e30]:
+          - text: on the
+          - link [ref=e31] [cursor=pointer]:
+            - /url: https://projekte.ffg.at/projekt/4348689
+            - text: EPILEPSIA
+          - text: project, teaching models to see
+        - generic [ref=e32]: a seizure coming. I care about machine learning
+        - generic [ref=e33]: that leaves the notebook, medical data, and
+        - generic [ref=e34]: building small things for the web on the side.
+    - region "Work 98–26" [ref=e35]:
+      - generic [ref=e37]:
+        - heading "Work 98–26" [level=2] [ref=e38]:
+          - generic [ref=e39]: Work
+          - generic [ref=e40]: 98–26
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - link "01 tstar.io" [ref=e44] [cursor=pointer]:
+              - /url: https://tstar.io
+              - generic [ref=e45]: "01"
+              - text: tstar.io
+          - listitem [ref=e46]:
+            - link "02 maldamaldort.com" [ref=e47] [cursor=pointer]:
+              - /url: https://maldamaldort.com
+              - generic [ref=e48]: "02"
+              - text: maldamaldort.com
+          - listitem [ref=e49]:
+            - link "03 latoscana.at" [ref=e50] [cursor=pointer]:
+              - /url: https://latoscana.at
+              - generic [ref=e51]: "03"
+              - text: latoscana.at
+  - contentinfo [ref=e52]:
+    - paragraph [ref=e53]: Write to me
+    - link "me@alexanderwolf.xyz" [ref=e54] [cursor=pointer]:
+      - /url: mailto:me@alexanderwolf.xyz
+    - generic [ref=e55]:
+      - paragraph [ref=e56]:
+        - text: Work
+        - link "alexander.wolf@teamviewer.com" [ref=e57] [cursor=pointer]:
+          - /url: mailto:alexander.wolf@teamviewer.com
+      - paragraph [ref=e58]:
+        - text: Elsewhere
+        - link "GitHub" [ref=e59] [cursor=pointer]:
+          - /url: https://github.com/brudi4550
+        - text: ","
+        - link "Stack Overflow" [ref=e60] [cursor=pointer]:
+          - /url: https://stackoverflow.com/users/13034776/brudi4550
+      - paragraph [ref=e61]:
+        - text: Linz, Austria
+        - time [ref=e62]: 15:53:41
+      - paragraph [ref=e63]: © 2026 Alexander Wolf
